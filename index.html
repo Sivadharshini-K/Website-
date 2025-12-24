@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Spicy Carner</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+body{
+  color:#fff;
+  background:#000;
+}
+
+/* NAVBAR */
+nav{
+  background:#000;
+  padding:15px;
+  display:flex;
+  justify-content:space-around;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+nav a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{ color:orange; }
+
+/* SECTIONS */
+section{
+  padding:70px 10%;
+  min-height:100vh;
+  background-blend-mode:overlay;
+  background-color:rgba(0,0,0,0.65);
+}
+h1{
+  color:orange;
+  margin-bottom:25px;
+  text-align:center;
+}
+
+/* LOGIN */
+#login{
+  background:url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4") center/cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.login-box{
+  background:rgba(0,0,0,0.8);
+  padding:40px;
+  width:320px;
+  border-radius:15px;
+  text-align:center;
+}
+.login-box h2{ color:orange; }
+.login-box input, .login-box button{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:none;
+  border-radius:8px;
+}
+.login-box button{
+  background:orange;
+  font-weight:bold;
+}
+
+/* HOME */
+#home{
+  background:url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092") center/cover;
+  text-align:center;
+}
+#home h1{ font-size:45px; }
+
+/* FOOD MENU */
+#special{
+  background:url("https://images.unsplash.com/photo-1540189549336-e6e99c3679fe") center/cover;
+}
+.foods{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.card{
+  background:#222;
+  padding:15px;
+  border-radius:12px;
+  text-align:center;
+}
+.card img{
+  width:100%;
+  height:150px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+/* ORDER */
+#order{
+  background:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") center/cover;
+}
+.order-box{
+  background:#222;
+  max-width:400px;
+  margin:auto;
+  padding:30px;
+  border-radius:15px;
+}
+.order-box select,
+.order-box input,
+.order-box button{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+}
+.order-box button{
+  background:orange;
+  font-weight:bold;
+}
+
+/* SERVICES */
+#services{
+  background:url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3") center/cover;
+}
+.service-box{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.service-card{
+  background:#222;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+}
+.service-card h3{ color:orange; }
+
+/* BOOKING */
+#booking{
+  background:url("https://images.unsplash.com/photo-1528605248644-14dd04022da1") center/cover;
+}
+.booking-box{
+  background:#222;
+  max-width:500px;
+  margin:auto;
+  padding:30px;
+  border-radius:15px;
+}
+.booking-box input,
+.booking-box select,
+.booking-box textarea,
+.booking-box button{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:none;
+  border-radius:8px;
+}
+.booking-box textarea{ height:100px; }
+.booking-box button{
+  background:orange;
+  font-weight:bold;
+}
+
+/* CHEFS */
+#chef{
+  background:url("https://images.unsplash.com/photo-1551218808-94e220e084d2") center/cover;
+}
+.chefs{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.chef-card{
+  background:#222;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+}
+.chef-card img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  border:4px solid orange;
+  object-fit:cover;
+  margin-bottom:10px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#login">Login</a>
+  <a href="#home">Home</a>
+  <a href="#special">Foods</a>
+  <a href="#order">Order</a>
+  <a href="#services">Services</a>
+  <a href="#booking">Booking</a>
+  <a href="#chef">Chefs</a>
+</nav>
+
+<!-- LOGIN -->
+<section id="login">
+  <div class="login-box">
+    <h2>Login to Spicy Carner</h2>
+    <input type="text" placeholder="Username">
+    <input type="password" placeholder="Password">
+    <button>Login</button>
+  </div>
+</section>
+
+<!-- HOME -->
+<section id="home">
+  <h1>Welcome to Spicy Carner</h1>
+  <p>Best Taste • Affordable Price • Premium Quality</p>
+</section>
+
+<!-- FOOD MENU -->
+<section id="special">
+  <h1>Our Special Menu</h1>
+  <div class="foods">
+    <div class="card"><img src="https://images.unsplash.com/photo-1600628422019-8b0b3f63d2e1"><h3>Chicken Biryani</h3><p>₹180</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141"><h3>Pizza</h3><p>₹199</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1604908177522-040a07c8fdd4"><h3>Burger</h3><p>₹99</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38"><h3>Fried Chicken</h3><p>₹150</p></div>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section id="order">
+  <h1>Place Your Order</h1>
+  <div class="order-box">
+    <select>
+      <option>Select Food</option>
+      <option>Chicken Biryani</option>
+      <option>Pizza</option>
+      <option>Burger</option>
+      <option>Fried Chicken</option>
+    </select>
+    <input type="number" placeholder="Quantity">
+    <button>Order Now 🍽️</button>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h1>Our Services</h1>
+  <div class="service-box">
+    <div class="service-card"><h3>💍 Wedding Hall</h3><p>500+ Guests Capacity</p></div>
+    <div class="service-card"><h3>🎉 Party Hall</h3><p>All events & celebrations</p></div>
+    <div class="service-card"><h3>🍽️ Catering</h3><p>Veg & Non-Veg</p></div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <h1>Online Booking</h1>
+  <div class="booking-box">
+    <input type="text" placeholder="Full Name">
+    <input type="tel" placeholder="Mobile Number">
+    <input type="date">
+    <select>
+      <option>Select Booking Type</option>
+      <option>Table Booking</option>
+      <option>Wedding Hall</option>
+      <option>Party Hall</option>
+      <option>Catering</option>
+    </select>
+    <input type="number" placeholder="Number of Guests">
+    <textarea placeholder="Additional Requirements"></textarea>
+    <button>Book Now 📅</button>
+  </div>
+</section>
+
+<!-- CHEFS -->
+<section id="chef">
+  <h1>Our Expert Chefs</h1>
+  <div class="chefs">
+    <div class="chef-card">
+      <img src="https://images.unsplash.com/photo-1621607512022-6aecc4fed814">
+      <h3>Chef Arjun</h3>
+      <p>Indian Cuisine</p>
+      <p>Experience: 18 Years</p>
+    </div>
+    <div class="chef-card">
+      <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8">
+      <h3>Chef Priya</h3>
+      <p>South Indian</p>
+      <p>Experience: 12 Years</p>
+    </div>
+    <div class="chef-card">
+      <img src="https://images.unsplash.com/photo-1625944525533-473f1a3f5c7c">
+      <h3>Chef Rahul</h3>
+      <p>Continental</p>
+      <p>Experience: 14 Years</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
